@@ -3,6 +3,6 @@
     * [Install Forge](https://github.com/dtccx/java_platform/wiki/Install-Forge)
   * [Start AI program](https://github.com/dtccx/java_platform/wiki/Start-AI-program)
     * [Import project file](https://github.com/dtccx/java_platform/wiki/Import-project)
-    * [Create function](https://github.com/dtccx/java_platform/wiki/Install-Forge)
-  * [Samples](https://github.com/dtccx/java_platform/wiki/Forge-Overview)
+    * [Create function](https://github.com/dtccx/java_platform/wiki/Create-Functions)
+  * [Samples](https://github.com/dtccx/java_platform/wiki/Samples)
 * [Submission Instruction](https://github.com/dtccx/java_platform/wiki/Submission-Instruction)
