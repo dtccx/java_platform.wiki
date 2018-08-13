@@ -1,5 +1,5 @@
 ## (Recommend Eclipse, some api lost in IntelliJ with the latest version)
-## For Mac OSX user, the cmd is **_"./gradlew setupDecompWorkspace"_** instead of gradlew setupDecompWorkspace
+#### For Mac OSX user, the cmd is **_"./gradlew setupDecompWorkspace"_** instead of gradlew setupDecompWorkspace
 1. Obtain a source distribution from forge’s [files](http://files.minecraftforge.net/) site. (Look for the Mdk file type, or Src in older 1.8/1.7 versions).  
 2. Extract the downloaded source distribution to an empty directory. You should see a bunch of files, and an example mod is placed in **_src/main/java_** for you to look at. Only a few of these files are strictly necessary for mod development, and you may reuse these files for all your projects These files are:  
   * build.gradle
