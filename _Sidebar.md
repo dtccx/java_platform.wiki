@@ -1,5 +1,5 @@
 * [The GDMC Framework](https://github.com/dtccx/java_platform/wiki/The-GDMC-Framework)
-** [Forge Overview](a)
+* * [Forge Overview](a)
 Using MCEdit
 Filters
 Creating a Filter for MCEdit
