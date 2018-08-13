@@ -3,5 +3,5 @@
     * [Install Forge](https://github.com/dtccx/java_platform/wiki/Install-Forge)
   * [Start AI program](https://github.com/dtccx/java_platform/wiki/Forge-Overview)
     * [Import project file](https://github.com/dtccx/java_platform/wiki/Install-Forge)
-    * [Create your function](https://github.com/dtccx/java_platform/wiki/Install-Forge)
+    * [Create function](https://github.com/dtccx/java_platform/wiki/Install-Forge)
 * [Submission Instruction](https://github.com/dtccx/java_platform/wiki/Submission-Instruction)
