@@ -1,4 +1,4 @@
-[The GDMC Framework](a)
+[The GDMC Framework](https://github.com/dtccx/java_platform/wiki/The-GDMC-Framework)
 MCEdit Overview
 Using MCEdit
 Filters
