@@ -1,24 +1,17 @@
 # What is it?
-MCEdit is a program developed primarily by codewarrior0 (with many other contributors) to enable Minecraft players to freely edit their Minecraft world outside of the game.
+Minecraft Forge is a modding API (Application Programming Interface), which makes it easier to create mods, and also make sure mods are compatible with each other.
 
-To quote the MCEdit Wikipage:
+The method that you are trying to use, by deleting META-INF and placing the files is not the way to install mods anymore. The new Minecraft launcher prevents modification of the actual game files, because it simply re-downloads them if they have changed.
 
-"MCEdit is a versatile map editor, designed for moving blocks, creating land, adding others' creation, or just about anything possible within Minecraft. With it, you can...
+Instead, you can create a new 'profile' in the Minecraft launcher containing the modified game file, preventing the launcher from refreshing the files. Forge actually comes with an automatic installer, which does this for you.
 
-open a level of nearly any type and fly around in glorious 3D!
-select millions of blocks and clone them anywhere else in the level
-fill a boxy selection with the block of your choice, or replace one kind of block with another
-export blocks to a "schematic" file for later use
-import a schematic or an entire level into any world using the crane
-move the player or his spawn point
-create and and remove chunks from the world
-fill blackened areas with light
-find bugs!"
+
 # Why we like it?
-We find MCEdit to be the perfect environment for exploring AI generative techniques within a Minecraft world (without having to worry about hooking an agent up into the actual game itself). Using the "Filter" plugin system included in MCEdit, you can easily write python scripts that can access and manipulate a Minecraft map file with little-to-no overhead. If you don't believe us, head over to the filters page to see for yourself.
+We find MC Forge to be the perfect environment for exploring AI generative techniques within a Minecraft world (without having to worry about hooking an agent up into the actual game itself). Using the our command included in MC Forge, you can easily write java scripts that can access and manipulate a Minecraft map file with little-to-no overhead.
 
 # How to get it?
-Follow the directions titled First Steps on the Framework page!
+Follow the directions on the HOME page!
 
 # Other important information
-MCEdit has its own API page which explains a lot of its inner methods and functionality. Check it out for detailed function and class explanations.
+MC Forge has its own API page which explains a lot of its inner methods and functionality. Check it out for detailed function and class explanations.
+http://mcforge.readthedocs.io/en/latest/
