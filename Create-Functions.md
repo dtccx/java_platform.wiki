@@ -4,4 +4,10 @@ Your AI function is to generate a new intelligent map in this customized block.
 
 # How to write your own function
 under src/main/java/ccx/build  folder
+
 write under the file BuildBlocks.java to create your own world.
+
+We use the cmd ""
+to create House groups. The Function is under 
+
+You can easily change function with Command_cmd.java to create your own command.
