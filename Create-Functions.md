@@ -9,5 +9,5 @@ write under the file BuildBlocks.java to create your own world.
 
 We use the cmd ""
 to create House groups. The Function is under 
-
+![a](https://github.com/dtccx/java_platform/blob/master/pics/buildHouse.png)
 You can easily change function with Command_cmd.java to create your own command.
