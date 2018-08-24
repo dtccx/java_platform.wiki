@@ -8,13 +8,15 @@ under src/main/java/ccx/build  folder
 write under the file BuildBlocks.java to create your own world.
 
 # Command Usage
-1. We use the cmd **"cmd GOLD_BLOCK(Material) buildHouse(Function_name) 20 20 20 (len wid height)"**
+1. We use the cmd 
+
+_**"cmd GOLD_BLOCK(Material) buildHouse(Function_name) 20 20 20 (len wid height)"**_
 
 to create House groups having certain length/width/height.
 
 2. We use another cmd 
 
-"build x1 y1 z1 x2 y2 z2"
+_**"build x1 y1 z1 x2 y2 z2"**_
 
 to create Blocks having certain coordinate.
 
